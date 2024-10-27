@@ -1,28 +1,28 @@
-INTRODUÇÃO
+1 INTRODUÇÃO
 
 Nos presentes dias, o desenvolvimento de softwares é uma atividade econômica de natureza terciária, que tem obtido continuo crescimento ao longo dos últimos anos, porém acompanhado do crescimento do mesmo urge a necessidade de maior entendimento sobre as adversidades resultantes das variadas demandas de uma aplicação, estruturando de maneira diferente as aplicações, as variações de estruturações são estudadas dentro do campo de arquitetura de software. Por meio deste contexto, este artigo busca abordar a arquitetura em camadas, visando um aprofundamento em seus conceitos.
 
-DESENVOLVIMENTO
+2 DESENVOLVIMENTO
 
-1.0 CONCEITO
+2.1 CONCEITO
 
 Segundo Fowler (2002), A arquitetura em camadas é como dividir o sistema entre suas responsabilidades, trazendo algo mais separado entre suas preocupações. Sendo essas camadas a "Interface com o usuário", a logica central que seria as "regras do sistema" e a camada de persistência de banco, onde os dados serão armazenados (Bass et al., 2012). Para os autores Fowler (2002) e Bushman (1996) ambos concordam que uma arquitetura em camadas tem como diferencial a sua manutenibilidade, pois facilita a substituição e atualização dos componentes. 
 
-1.1 EVOLUÇÃO
+2.2 EVOLUÇÃO
 
-A arquitetura em camadas é uma das mais antigas e mais utilizadas atualmente. A Arquitetura em camadas é um dos padrões arquiteturais mais usados, desde que os primeiros sistemas de software de maior porte foram construídos nas décadas de 60 e 70 (Marco Valente, 2022). Uma das primeiras propostas de arquitetura em camadas foi elaborada por Edsger W. Dijkstra, em 1968, para um sistema operacional denominado THE. Onde conclui que a arquitetura em camadas é parte fundamental na construção de um software robusto (Dijkstra, 1968). "Conforme os avanços das principais teclogias de desenvolvimento, assim também desenvolveu a arquitetura em camadas.  Com o tempo, a arquitetura em camadas passou a ser amplamente utilizada em sistemas empresariais, como o Java EE, que organiza as responsabilidades em camadas" (Buschmann, 1996). Assim como também apontou Len Bass (2012) com a criação e evolução do Spring Framework, que permite a grande modularização dos sistemas. E mais atualmente, conforme aponta Fowler (2020) Mais recentemente, com a ascensão dos microservices, a arquitetura em camadas começou a ser combinada com outras abordagens para criar sistemas mais escaláveis e flexíveis. 
+A arquitetura em camadas é uma das mais antigas e mais utilizadas atualmente. A Arquitetura em camadas é um dos padrões arquiteturais mais usados, desde que os primeiros sistemas de software de maior porte foram construídos nas décadas de 60 e 70 (Marco Valente, 2022). Uma das primeiras propostas de arquitetura em camadas foi elaborada por Edsger W. Dijkstra, em 1968, para um sistema operacional denominado THE. Onde conclui que a arquitetura em camadas é parte fundamental na construção de um software robusto (Dijkstra, 1968). "Conforme os avanços das principais teclogias de desenvolvimento, assim também desenvolveu a arquitetura em camadas.  Com o tempo, a arquitetura em camadas passou a ser amplamente utilizada em sistemas empresariais, como o Java EE, que organiza as responsabilidades em camadas" (Buschmann, 1996). Assim como também apontou Len Bass (2012) com a criação e evolução do Spring Framework, que permite a grande modularização dos sistemas. E mais atualmente, conforme aponta Fowler (2020) Mais recentemente, com a ascensão dos microserviços, a arquitetura em camadas começou a ser combinada com outras abordagens para criar sistemas mais escaláveis e flexíveis. 
 
-1.2 VANTAGENS E DESVANTAGENS
+2.3 VANTAGENS E DESVANTAGENS
 
 A Arquitetura em camadas permite modularidade e independências entre componentes, facilitando manutenção e atualizações no sistema. Por exemplo, em um sistema bancário o design da interface pode ser alterado sem afetar as regras de negócio, sem riscos de segurança ao núcleo do sistema (Fowler, 2002). Em contraponto, pode resultar em pontos de acoplamento em excesso se houver alto fluxo de dados entre as aplicações, ocasionando altos índices de latência (Buschmann, 1996)
 
-1.3 APLICAÇÕES
+2.4 APLICAÇÕES
 
 É Amplamente utilizada para organização de serviços, no qual as camadas são definidas em interface (Frontend), lógica de negócios(Backend) e persistência de dados(Banco de dados), podendo ser combinadas com outras arquiteturas, como microserviços por exemplo, no qual a organização vertical é realizada pela aplicação da arquitetura em camadas, enquanto a de microserviços divide as camadas horizontalmente em microserviços independentes, resultando em sistemas modulares e escaláveis, como descrito por Valente(2020) "a combinação da arquitetura em camadas com microserviços resulta em sistemas modulares e escaláveis, com cada serviço mantendo suas camadas internas", resultando em maior independência entre os microserviços que compõem o sistema.
 
 Com o avanço da hospedagem em nuvem, a arquitetura em camada cada vez mais tem avançado em direção a combinações hibridas com outras estruturações, principalmente serverless e microserviços, buscando uma maior escalabilidade e menor custo de manutenção (Fowler, 2020). Richard e Ford (2020) afirmam que a combinação permite uma eficiente utilização de recursos, alinhando escalabilidade e flexibilidade.
 
-2 CONCLUSÃO
+3 CONCLUSÃO
 
 A partir das informações apresentadas ao longo deste presente artigo, pode-se ter uma melhor dimensão sobre as características apresentadas pela arquitetura em camadas, bem como suas vantagens e desvantagens que corroboram para sua atuação ou o descarte de sua utilização em um projeto. Com base neste contexto pode-se afirmar que em projetos menores com baixo fluxo de informações, sua utilização deve ser considerada, no entanto, a partir de projetos com maior fluxo de informações, deve-se considerar a combinação hibridas com outras arquiteturas.
 
