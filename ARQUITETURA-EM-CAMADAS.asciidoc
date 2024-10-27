@@ -28,6 +28,7 @@ A partir das informações apresentadas ao longo deste presente artigo, pode-se 
 
 
 REFERENCIAS
+
 Fowler, Martin. Patterns of Enterprise Application Architecture. Addison-Wesley, 2002.
 
 RICHARDS, Mark; FORD, Neal. Fundamentals of Software Architecture: An Engineering Approach. 1. ed. Sebastopol, CA: O'Reilly Media, 2020.
