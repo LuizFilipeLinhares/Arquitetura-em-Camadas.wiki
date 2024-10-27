@@ -24,7 +24,7 @@ Com o avanço da hospedagem em nuvem, a arquitetura em camada cada vez mais tem 
 
 2 CONCLUSÃO
 
-A partir das informações apresentadas ao longo deste presente artigo, pode-se ter uma melhor dimensão sobre as características apresentadas pela arquitetura em camadas, bem como suas vantagens e desvantagens que corroboram para sua atuação ou o descarte de sua utilização em um projeto. Com base neste contexto pode-se afirmar que em projetos menores com baixo fluxo de informações, sua utilização deve ser considerada, no entanto, a partir de projetos com maior fluxo de informações, deve-se considerar a combinação com outras arquiteturas, como microserviços, citados anteriormente.
+A partir das informações apresentadas ao longo deste presente artigo, pode-se ter uma melhor dimensão sobre as características apresentadas pela arquitetura em camadas, bem como suas vantagens e desvantagens que corroboram para sua atuação ou o descarte de sua utilização em um projeto. Com base neste contexto pode-se afirmar que em projetos menores com baixo fluxo de informações, sua utilização deve ser considerada, no entanto, a partir de projetos com maior fluxo de informações, deve-se considerar a combinação hibridas com outras arquiteturas.
 
 
 REFERENCIAS
